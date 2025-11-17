@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K. Santhosh Portfolio</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Poppins, Arial; }
+    body { background:#0d0f1a; color:#fff; }
+    header { text-align:center; padding:60px 20px; background:linear-gradient(180deg,#11162a,#0d0f1a); }
+    .profile-pic { width:140px; height:140px; border-radius:50%; border:4px solid #6a5acd; margin:auto; display:block; box-shadow:0 0 25px #6a5acd; }
+    h1 { font-size:36px; margin-top:20px; }
+    .tag { opacity:0.7; margin-top:10px; }
+
+    nav { display:flex; justify-content:center; gap:20px; margin-top:30px; flex-wrap:wrap; }
+    nav a { padding:10px 20px; background:#1c2035; border-radius:8px; text-decoration:none; color:#fff; transition:0.3s; }
+    nav a:hover { background:#6a5acd; }
+
+    section { max-width:1000px; margin:60px auto; padding:20px; background:#121527; border-radius:16px; box-shadow:0 0 20px #080a12; }
+    h2 { font-size:28px; margin-bottom:20px; border-left:5px solid #6a5acd; padding-left:12px; }
+
+    /* Skills */
+    .skill { margin-bottom:20px; }
+    .bar { height:10px; width:100%; background:#333; border-radius:6px; margin-top:5px; }
+    .bar-fill { height:100%; border-radius:6px; background:#6a5acd; }
+
+    /* Certificates */
+    .cert-grid { display:flex; flex-wrap:wrap; gap:20px; }
+    .cert-card { width:260px; background:#1a1d2e; padding:15px; border-radius:12px; text-align:center; }
+    .cert-card img { width:100%; border-radius:10px; margin-top:10px; }
+
+    footer { text-align:center; padding:30px; margin-top:60px; opacity:0.5; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://via.placeholder.com/140" class="profile-pic" />
+  <h1>K. SANTHOSH</h1>
+  <p class="tag">AI & Data Science Engineer | Frontend Developer</p>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#certificates">Certificates</a>
+  </nav>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am K. Santhosh, an AI & Data Science enthusiast and a frontend developer.
+    I build responsive websites, intuitive UI, and beginner–level AI/ML projects.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skill">
+    <label>HTML</label>
+    <div class="bar"><div class="bar-fill" style="width:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <label>CSS</label>
+    <div class="bar"><div class="bar-fill" style="width:80%"></div></div>
+  </div>
+
+  <div class="skill">
+    <label>JavaScript</label>
+    <div class="bar"><div class="bar-fill" style="width:70%"></div></div>
+  </div>
+
+  <div class="skill">
+    <label>Python</label>
+    <div class="bar"><div class="bar-fill" style="width:60%"></div></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2>Education</h2>
+  <ul>
+    <li>B.Tech (AI & DS) — CGPA: 6.29/10 upto 5th sem</li>
+    <li>HSC — 54.16%</li>
+    <li>SSLC — 55.8%</li>
+  </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <ul>
+    <li>Student Management System</li>
+    <li>AI Voice Assistant</li>
+    <li>Portfolio Website</li>
+  </ul>
+</section>
+
+<!-- RESUME -->
+<section id="resume">
+  <h2>Resume</h2>
+  <p>Full resume content here:</p>
+  <h3>Contact</h3>
+  <p>Email: santhoshkarupputhurai@gmail.com<br>Phone: +91 6382693880</p>
+
+  <h3>Education</h3>
+  <ul>
+    <li>B.Tech (AI & DS)</li>
+    <li>HSC</li>
+    <li>SSLC</li>
+  </ul>
+
+  <h3>Skills</h3>
+  <p>HTML, CSS, JavaScript, React, Python, MongoDB</p>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+  <h2>Certificates</h2>
+
+  <div class="cert-grid">
+
+    <div class="cert-card">
+      <h3>IBM AI Engineering</h3>
+      <img src="cert.png"Certificate 1" />
+    </div>
+
+    <div class="cert-card">
+      <h3>AI Fundamentals</h3>
+      <img src="cert.png" alt="Certificate 2" />
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2025 K. Santhosh — All Rights Reserved
+</footer>
+
+</body>
+</html>
